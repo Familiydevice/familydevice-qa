@@ -12,6 +12,14 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.191 · Simulator-Build 352
+
+Zwei Korrekturen für andere Sprachen als Deutsch: Der Suchtfaktor einer App („mittel“, „hoch“ …) erscheint jetzt in der Sprache der App, und „Zeit geben“ / „Sperren“ auf der Kinderseite werden bei langen Übersetzungen kleiner statt abgeschnitten. Die Texte von 0.9.190 (Regeln, Verlauf) sind in diesem Build übersetzt.
+
+Bitte prüfen: iPhone auf eine andere Sprache stellen (z. B. Bulgarisch oder Französisch) und die Kinderseite öffnen – steht unter den Apps kein deutsches Wort mehr, und sind beide Knöpfe ganz lesbar? Die fünf Suchtfaktor-Wörter selbst folgen übersetzt mit dem nächsten Build.
+
+[Simulator-Release 0.9.191 (Build 352)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.191)
+
 ### 0.9.190 · Simulator-Build 351
 
 Zwei Reiter der Kinderseite auf dem Eltern-iPhone sind neu aufgebaut.
