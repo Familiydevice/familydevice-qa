@@ -12,6 +12,21 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.189 · Simulator-Build 350
+
+Die Seite eines Kindes auf dem Eltern-iPhone ist neu aufgebaut: Statt einer langen Seite und „Erweiterte Einstellungen“ gibt es unten vier Reiter.
+
+- **Heute:** Ganz oben steht einmal, was gerade gilt („Gesperrt: Games (Zeit um)“, bis wann, welche Sperre als Nächstes kommt). Darunter „Zeit geben“ und „Sperren“; hinter „…“ liegen die eigenen Schnellaktionen (Internet aus, Anpingen, App Store) und deren Bearbeitung. Offene Anfragen erscheinen darunter. Die Apps stehen als Liste mit „Jetzt“, „Heute“ und neu „7 Tage“.
+- **Regeln:** Limits als Kacheln (vier pro Reihe), Priorität, Zeitpläne, Freizeiten, Wenn-Dann, Immer erlaubt, Apps, Sicherheit. Ganz unten „Kinder-iPhone“ mit Gerätestatus, Bildschirmzeit-Zugriff, Push und „Kinder-iPhone trennen“.
+- **Verlauf:** Protokoll, Anfragen, Mitteilungen, Entsperrt, Tagesverlauf, Netzwerk.
+- **Orte:** Bewegung und Orte.
+
+Bitte prüfen: Sind alle Funktionen der früheren „Erweiterten Einstellungen“ wiederzufinden? Öffnen „Zeit geben“, „Sperren“ und „…“ ihre Auswahl, und ändert sich danach die Statuskarte? Zeigt die Statuskarte bei mehreren gleichzeitig aktiven Regeln jede mit ihrem Ende? Erscheint nach „Anpingen“ die Antwort als Zeile unter den Knöpfen? Mit zwei gekoppelten Kindern: Wechselt ein Tipp auf den Namen oben das Kind, und steht das Personen-Symbol (Einstellungen) oben rechts auch auf der Kinderseite?
+
+„7 Tage“ zeigt Schätzungen aus dem Datenverkehr, keine Tageslimits. Die neuen Texte sind zunächst nur auf Deutsch; die Übersetzungen folgen mit dem nächsten Build.
+
+[Simulator-Release 0.9.189 (Build 350)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.189)
+
 ### 0.9.188 · Simulator-Build 349
 
 Neu ist ein Protokoll je Kind: Öffnet auf dem Eltern-iPhone die Seite des Kindes, dann „Erweiterte Einstellungen“ → „Protokoll“. Dort steht sekundengenau, wer was auf welchem iPhone getan hat – geänderte Regeln, Sperren und Freigaben, Anfragen, PIN-Eingaben (auch falsche), entzogene Freigaben, ein ausgeschalteter Netzwerkschutz, eine verstellte Uhr. Auffälliges ist orange markiert und lässt sich über „Anzeigen“ filtern; oben rechts kann das Protokoll geteilt werden. Steht etwas Auffälliges darin, zeigt die Zeile „Erweiterte Einstellungen“ auf der Kinderseite „Protokoll: Auffällig“. Das Protokoll bleibt 30 Tage auf dem Eltern-iPhone, auch wenn die App auf dem Kinder-iPhone gelöscht wird. Was auf dem Eltern-iPhone selbst getan wurde, steht unter dem Zahnrad → „Protokoll dieses iPhones“.
