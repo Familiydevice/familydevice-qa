@@ -12,6 +12,16 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.188 · Simulator-Build 349
+
+Neu ist ein Protokoll je Kind: Öffnet auf dem Eltern-iPhone die Seite des Kindes, dann „Erweiterte Einstellungen“ → „Protokoll“. Dort steht sekundengenau, wer was auf welchem iPhone getan hat – geänderte Regeln, Sperren und Freigaben, Anfragen, PIN-Eingaben (auch falsche), entzogene Freigaben, ein ausgeschalteter Netzwerkschutz, eine verstellte Uhr. Auffälliges ist orange markiert und lässt sich über „Anzeigen“ filtern; oben rechts kann das Protokoll geteilt werden. Steht etwas Auffälliges darin, zeigt die Zeile „Erweiterte Einstellungen“ auf der Kinderseite „Protokoll: Auffällig“. Das Protokoll bleibt 30 Tage auf dem Eltern-iPhone, auch wenn die App auf dem Kinder-iPhone gelöscht wird. Was auf dem Eltern-iPhone selbst getan wurde, steht unter dem Zahnrad → „Protokoll dieses iPhones“.
+
+Neu ist außerdem unter „Erweiterte Einstellungen“ → „Sicherheit“ der Schalter „PIN-Eingabe am Kinder-iPhone sperren“. Ist er an, zeigt das Kinder-iPhone statt des PIN-Felds einen Hinweis; die Regeln lassen sich dann nur noch vom Eltern-iPhone ändern. Prüft auf einem echten Kinder-iPhone: Schalter einschalten, am Kinder-iPhone den Elternbereich öffnen – das PIN-Feld darf nicht erscheinen, und der Versuch steht danach im Protokoll. Ist kein Eltern-iPhone mehr gekoppelt oder meldet sich längere Zeit keines, öffnet sich die PIN-Eingabe wieder.
+
+Im Simulator zeigt das Protokoll Beispieleinträge; echte Einträge vom Kinder-iPhone brauchen zwei gekoppelte Test-iPhones.
+
+[Simulator-Release 0.9.188 (Build 349)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.188)
+
 ### 0.9.187 · Simulator-Build 347
 
 Öffnet auf dem Eltern-iPhone den Schutzstatus eines Kindes. Wenn die App auf dem Kinder-iPhone zu alt ist, um eine neue Regel zu verstehen, zeigt der Status an, auf welchem Gerät ihr familydevice aktualisieren sollt.
