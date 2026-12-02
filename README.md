@@ -12,6 +12,19 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.190 · Simulator-Build 351
+
+Zwei Reiter der Kinderseite auf dem Eltern-iPhone sind neu aufgebaut.
+
+- **Regeln** ist jetzt eine Liste zum Lesen statt Kacheln: „Tageslimits“ (je Limit eine Zeile mit den heutigen Minuten, z. B. „18 / 30 Min.“, „Aufgebraucht“ oder „Frei bis …“, darunter ein Balken; „Limit hinzufügen“ am Ende), „Feste Zeiten“ (Zeitpläne mit Tagen und Uhrzeit, rot mit Ende, solange sie laufen), „Ausnahmen“ (Immer erlaubt, Freizeiten, Wenn-Dann) und „Schutz“ (Priorität, Apps, Sicherheit, Soziale Netzwerke). Läuft gerade eine Freigabe oder eine Schnellsperre, steht sie ganz oben unter „Gerade zusätzlich“.
+- **Verlauf** ist eine Zeitleiste: Protokoll, Anfragen und Hinweise des Kinder-iPhones stehen zusammen nach Tagen, das Neueste oben. Die Knöpfe „Alles“, „Auffällig“, „Anfragen“ und „Hinweise“ filtern. Darunter „Auswertungen“ (Tagesverlauf, Netzwerk, Entsperrt), „Protokoll exportieren“ und „Lebenszeichen“ (früher „Mitteilungen“: Test-Mitteilung, Meldeabstand).
+
+Bitte prüfen: Öffnet ein Tipp auf eine Limit-Zeile, eine feste Zeit und die Internet-Zeile jeweils den richtigen Dialog? Bietet „Limit hinzufügen“ dieselbe Auswahl wie früher die „+“-Kachel? Lässt sich eine offene Anfrage direkt in der Zeitleiste beantworten, und zeigt „Ältere zeigen“ bei mehr als 25 Einträgen den Rest?
+
+Auf dem Kinder-iPhone (Elternbereich) bleiben die Limits als Kacheln. Die neuen Texte sind zunächst nur auf Deutsch; die Übersetzungen folgen mit dem nächsten Build.
+
+[Simulator-Release 0.9.190 (Build 351)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.190)
+
 ### 0.9.189 · Simulator-Build 350
 
 Die Seite eines Kindes auf dem Eltern-iPhone ist neu aufgebaut: Statt einer langen Seite und „Erweiterte Einstellungen“ gibt es unten vier Reiter.
