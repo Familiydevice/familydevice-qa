@@ -12,6 +12,23 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.194 · Simulator-Build 358
+
+„Soziale Netzwerke“ ist jetzt eine **Beta** und standardmäßig aus. Unter Regeln → Schutz steht „Soziale Netzwerke“ mit dem Abzeichen BETA. Erst mit dem Schalter oben auf dieser Seite werden angesehene Profile protokolliert und lassen sich Netzwerke auf freigegebene Profile beschränken. Ältere Einstellungen dazu wirken nicht, solange der Schalter aus ist.
+
+Bitte prüfen: Steht „Soziale Netzwerke“ bei einem neuen Kind auf „aus“? Erscheinen nach dem Einschalten die Netzwerke und „Profil hinzufügen“?
+
+[Simulator-Release 0.9.194 (Build 358)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.194)
+
+### 0.9.193 · Simulator-Build 357
+
+- **Profile im Verlauf:** Jedes Profil von Instagram, TikTok, YouTube, Facebook, X, Threads, Snapchat, Reddit, Twitch oder Pinterest, das das Kind im Browser öffnet, steht einmal am Tag mit Link im Verlauf (bei einem gesperrten Aufruf ein weiteres Mal). Im Reiter Verlauf filtert der neue Knopf „Profile“ danach. In den Apps der Netzwerke selbst ist das Profil nicht zu erkennen, der Datenverkehr ist verschlüsselt.
+- **„Nur freigegebene Profile“** ist wieder da: pro Netzwerk verschwindet die App, im Browser öffnen sich nur freigegebene Profile.
+
+Ab 0.9.194 ist beides eine Beta und standardmäßig aus. Prüfen lässt sich das Erkennen nur auf einem echten iPhone mit Netzwerkfilter.
+
+[Simulator-Release 0.9.193 (Build 357)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.193)
+
 ### 0.9.192 · Simulator-Build 356
 
 Sicherheits-Version: Die Wege, auf denen ein Kind Sperren umgehen konnte, sind geschlossen, und mehr von dem, was auf dem Kinder-iPhone passiert, steht im Verlauf.
