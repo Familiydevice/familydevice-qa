@@ -12,6 +12,12 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.195 · Simulator-Build 359
+
+Gleicher Stand wie 0.9.194, jetzt mit allen Übersetzungen der Versionen 0.9.192 bis 0.9.194. Diese Version ist im App Store zur Prüfung eingereicht.
+
+[Simulator-Release 0.9.195 (Build 359)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.195)
+
 ### 0.9.194 · Simulator-Build 358
 
 „Soziale Netzwerke“ ist jetzt eine **Beta** und standardmäßig aus. Unter Regeln → Schutz steht „Soziale Netzwerke“ mit dem Abzeichen BETA. Erst mit dem Schalter oben auf dieser Seite werden angesehene Profile protokolliert und lassen sich Netzwerke auf freigegebene Profile beschränken. Ältere Einstellungen dazu wirken nicht, solange der Schalter aus ist.
