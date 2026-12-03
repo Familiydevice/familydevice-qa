@@ -12,6 +12,23 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.192 · Simulator-Build 356
+
+Sicherheits-Version: Die Wege, auf denen ein Kind Sperren umgehen konnte, sind geschlossen, und mehr von dem, was auf dem Kinder-iPhone passiert, steht im Verlauf.
+
+- **Elternbereich:** Er schließt sich, sobald familydevice auf dem Kinder-iPhone verlassen wird. Beim nächsten Öffnen ist wieder die PIN nötig. „Abbrechen“ in der Einrichtung eines schon gekoppelten iPhones verlangt die Eltern-PIN.
+- **Bildschirmzeit-Zugriff entzogen:** Das Kinder-iPhone meldet es sofort, es steht markiert im Verlauf, und das Internet bleibt gesperrt, bis der Zugriff wieder erteilt ist.
+- **Stromsparmodus:** Ein- und Ausschalten steht im Verlauf. Läuft familydevice im Stromsparmodus länger als 6 Stunden nicht, wird das gemeldet wie sonst nach 2 Minuten.
+- **Web-Regeln** (gesperrte Seiten, Internetzeiten, Kategorien) greifen jetzt auch, wenn familydevice auf dem Kinder-iPhone nicht geöffnet wird. Ein von Hand abgeschalteter Netzwerkfilter wird sofort gemeldet.
+- **Limits und feste Zeiten:** Ein Tageslimit hat Reserve-Stufen nach dem Limit. Gibt es mehr feste Zeiten, als iOS schalten kann, gehen die sperrenden vor, und die Eltern lesen einen Hinweis.
+- **Umwege:** Übersetzer- und Archivseiten zählen zu „VPN, Proxy & Tor“, andere YouTube-Oberflächen zu YouTube. Gesperrte Adressen mit Umlauten greifen.
+- **Verlauf:** neue Einträge für „Ohne Internet benutzt von … bis …“, für eine beendete Funkstille („hat sich von … bis … nicht gemeldet“) und für gelöschte iCloud-Daten der App.
+- **Eltern-iPhone:** Nicht bestätigte Regeln werden von selbst erneut gesendet. Leicht zu erratende PINs (123456, 111111 …) werden abgelehnt.
+
+Bitte prüfen: Auf dem Kinder-iPhone den Elternbereich mit PIN öffnen, die App verlassen und wieder öffnen – ist er geschlossen? Flugmodus für zehn Minuten einschalten und das iPhone dabei benutzen – steht danach „Ohne Internet benutzt“ im Verlauf des Eltern-iPhones? Im Simulator lassen sich Bildschirmzeit, Netzwerkfilter und Stromsparmodus nicht prüfen; das geht nur auf einem echten iPhone. Die neuen Texte sind zunächst nur auf Deutsch.
+
+[Simulator-Release 0.9.192 (Build 356)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.192)
+
 ### 0.9.191 · Simulator-Build 355
 
 Zwei Korrekturen für andere Sprachen als Deutsch: Der Suchtfaktor einer App („mittel“, „hoch“ …) erscheint jetzt in der Sprache der App, und „Zeit geben“ / „Sperren“ auf der Kinderseite werden bei langen Übersetzungen kleiner statt abgeschnitten. Die Texte von 0.9.190 (Regeln, Verlauf) sind in diesem Build übersetzt.
