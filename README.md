@@ -12,6 +12,20 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.196 · Simulator-Build 362
+
+**Drei Tarife statt PRO: Gratis, Basic und Pro.** Ein Preis für die ganze Familie, egal wie viele Kinder.
+
+- **Gratis** (für immer): sperren und freigeben mit einem Tipp, ein Tageslimit, ein Zeitplan, das Kind kann nach Zeit fragen, Schutz gegen Aushebeln.
+- **Basic**: beliebig viele Zeitpläne, eigene Limits für App-Gruppen, freie Zeiten, die 7-Tage-Ansicht und der Verlauf früherer Tage, Grundfilter.
+- **Pro**: Regeln, die von selbst greifen (Wenn-Dann, QR-Codes, Orte), Anfragen mit Begründung und Verlauf, eigene Filterlisten und Werbeblocker, Orte und Verlauf.
+- Neue Familien testen 30 Tage lang alles, ohne Zahlungsdaten. Danach bleibt Gratis.
+- Unter „Tarife“ stehen die drei Karten mit dem Umschalter Monatlich / Jährlich. Was im eigenen Tarif nicht enthalten ist, trägt das Abzeichen BASIC oder PRO. Regeln, die über den Tarif hinausgehen, bleiben gespeichert und ruhen („Ruht – gilt wieder mit Basic“).
+
+Bitte prüfen: Zeigt „Tarife“ drei Karten? Lässt sich in Gratis genau ein Limit und ein Zeitplan anlegen, und führt der zweite zur Tarif-Seite? Mit dem Startargument `-FDPlan free`, `basic` oder `trial` lässt sich der Tarif im Simulator umstellen. Preise und Kauf zeigt der Simulator nicht, die gibt es nur auf einem echten iPhone über TestFlight.
+
+[Simulator-Release 0.9.196 (Build 362)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.196)
+
 ### 0.9.195 · Simulator-Build 359
 
 Gleicher Stand wie 0.9.194, jetzt mit allen Übersetzungen der Versionen 0.9.192 bis 0.9.194. Diese Version ist im App Store zur Prüfung eingereicht.
