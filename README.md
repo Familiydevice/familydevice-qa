@@ -12,6 +12,14 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.197 · Simulator-Build 364
+
+Apple hat 0.9.196 abgelehnt, weil vor den iOS-Abfragen (Bewegung & Fitness, Bildschirmzeit) Knöpfe wie „Erlauben“ oder „freischalten“ standen. Jetzt heißt jeder Knopf, der zu einer iOS-Abfrage führt, **„Weiter“**. Auf der Seite „Freigaben“ gibt es nur noch einen „Weiter“-Knopf: Er startet erst die offenen iOS-Abfragen und geht danach zum nächsten Schritt. Sonst gleicher Stand wie 0.9.196 (drei Tarife).
+
+Bitte prüfen: Steht in der Einrichtung, unter „Nutzung“ und bei fehlender Bildschirmzeit überall „Weiter“ statt „Erlauben“? Kommt man nach allen Abfragen mit „Weiter“ zum nächsten Schritt?
+
+[Simulator-Release 0.9.197 (Build 364)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.197)
+
 ### 0.9.196 · Simulator-Build 362
 
 **Drei Tarife statt PRO: Gratis, Basic und Pro.** Ein Preis für die ganze Familie, egal wie viele Kinder.
