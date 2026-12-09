@@ -12,6 +12,20 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.198 · Simulator-Build 366
+
+**Neues Preismodell: Grundschutz, Jugendschutz, Rundum-Schutz.** Kein Gratis-Tarif mehr. Jede Familie testet 14 Tage Rundum-Schutz komplett und kostenlos; danach wählt sie eine Stufe, ein Preis für die ganze Familie:
+
+- **Grundschutz** (1,99 €/Monat, 19,99 €/Jahr): Sperren, Zeit geben, Tageslimits, feste Zeiten, Freizeiten, Zeit anfragen, Apps im Überblick, Eltern-PIN, Pornofilter.
+- **Jugendschutz** (6,99 €/69,99 €): dazu Sperre für VPN, Proxy und Tor, Meldung bei Umgehung, Sperrliste Phishing.
+- **Rundum-Schutz** (9,99 €/99,99 €, empfohlen): dazu Tagesverlauf, Protokoll der letzten 30 Tage mit Export, alle Sperrlisten, Wenn-Dann-Regeln, soziale Netzwerke, Orte.
+
+Ohne Abo bleibt nur der Pornofilter an; alle anderen Regeln bleiben gespeichert und ruhen. Bisherige Pro-Abos zählen als Rundum-Schutz.
+
+Bitte prüfen: Zeigt die Tarifseite drei Stufen mit „Empfohlen“ bei Rundum-Schutz? Startet man mit `-FDPlan essential`, `youth` oder `expired`, sind die passenden Funktionen gesperrt (Schloss, Hinweis „Das gehört zu …“)?
+
+[Simulator-Release 0.9.198 (Build 366)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.198)
+
 ### 0.9.197 · Simulator-Build 364
 
 Apple hat 0.9.196 abgelehnt, weil vor den iOS-Abfragen (Bewegung & Fitness, Bildschirmzeit) Knöpfe wie „Erlauben“ oder „freischalten“ standen. Jetzt heißt jeder Knopf, der zu einer iOS-Abfrage führt, **„Weiter“**. Auf der Seite „Freigaben“ gibt es nur noch einen „Weiter“-Knopf: Er startet erst die offenen iOS-Abfragen und geht danach zum nächsten Schritt. Sonst gleicher Stand wie 0.9.196 (drei Tarife).
