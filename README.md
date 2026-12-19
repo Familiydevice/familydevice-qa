@@ -12,6 +12,16 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.200 · Simulator-Build 371
+
+**Tageslimits zählen wieder richtig.** Bisher fing die Zählung eines Tageslimits immer wieder bei 0 an: Jedes Mal, wenn die App oder eine ihrer Erweiterungen neu startete, hielt sie die gewählten Apps für geändert und richtete die Zählung neu ein. Das Limit wurde dadurch nie erreicht, und das Kind konnte alle Apps weiter nutzen. Betroffen waren Limits auf App-Gruppen und auf das ganze iPhone (sobald „Immer erlaubt“ mehrere Apps hat) sowie Wenn-Dann-Regeln auf App-Gruppen. Jetzt zählt das Limit den ganzen Tag durch.
+
+Dazu aus 0.9.199 (Build 369, ohne eigenen Eintrag): Hört die Zählung trotzdem einmal auf, merkt das Kinder-iPhone es am Lebenszeichen und richtet sie neu ein (höchstens alle 30 Minuten, steht im Protokoll). Die Eltern sehen dann „Zählt gerade nicht“ statt eines falschen „0 / 120 Min.“.
+
+Bitte prüfen (echtes Kinder-iPhone, im Simulator zählt iOS nicht): Ein Tageslimit von z. B. 15 Minuten auf eine Gruppe mit mindestens zwei Apps setzen, familydevice auf dem Kinder-iPhone zwischendurch schließen und wieder öffnen. Steigt auf dem Eltern-iPhone die Anzeige „x / 15 Min.“ weiter, und greift die Sperre nach 15 Minuten?
+
+[Simulator-Release 0.9.200 (Build 371)](https://github.com/Familiydevice/familydevice-qa/releases/tag/v0.9.200)
+
 ### 0.9.198 · Simulator-Build 366
 
 **Neues Preismodell: Grundschutz, Jugendschutz, Rundum-Schutz.** Kein Gratis-Tarif mehr. Jede Familie testet 14 Tage Rundum-Schutz komplett und kostenlos; danach wählt sie eine Stufe, ein Preis für die ganze Familie:
