@@ -12,6 +12,12 @@ dieselbe wie bei TestFlight.)
 
 ## Was ist neu
 
+### 0.9.201 · Simulator-Build 375
+
+**Auf Reisen gilt die Uhrzeit des Kindes.** Wenn eure iPhones unterschiedliche Ortszeiten haben, seht ihr beim Kind unter „Heute“ den Wochentag, die Uhrzeit und die Zeitzone des Kindes. Bei „Sperren“ endet „Bis 7 Uhr“ um 7 Uhr morgens beim Kind. Auch Tageslimits und der Tagesverlauf richten sich nach der Mitternacht am Ort des Kindes.
+
+Zum Prüfen auf zwei gekoppelten Geräten nur die Zeitzone des Eltern-iPhones wechseln. Unter „Regeln“ einen Zeitplan öffnen und unverändert speichern. Die Nachtruhe soll zur gleichen Uhrzeit beim Kind enden wie zuvor. Ist beim Kind schon Samstag und bei den Eltern noch Freitag, soll „Heute“ beim Kind bereits das Samstagslimit zeigen.
+
 ### 0.9.200 · Simulator-Build 371
 
 **Tageslimits zählen wieder richtig.** Bisher fing die Zählung eines Tageslimits immer wieder bei 0 an: Jedes Mal, wenn die App oder eine ihrer Erweiterungen neu startete, hielt sie die gewählten Apps für geändert und richtete die Zählung neu ein. Das Limit wurde dadurch nie erreicht, und das Kind konnte alle Apps weiter nutzen. Betroffen waren Limits auf App-Gruppen und auf das ganze iPhone (sobald „Immer erlaubt“ mehrere Apps hat) sowie Wenn-Dann-Regeln auf App-Gruppen. Jetzt zählt das Limit den ganzen Tag durch.
